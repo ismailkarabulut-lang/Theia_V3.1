@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=JetBrains+Mono:wght@300;400;500&family=Rajdhani:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-rajdhani: "Rajdhani", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-theia-bg: #020617;
+  --color-theia-purple: #22d3ee;
+  --color-theia-cyan: #22d3ee;
+  --color-theia-green: #22d3ee;
+  --color-theia-orange: #fbbf24;
+  --color-theia-red: #f43f5e;
+  --color-theia-blue: #38bdf8;
+  --color-theia-pink: #c084fc;
+  --color-theia-gold: #fbbf24;
+  --color-theia-teal: #22d3ee;
+}
+
+:root {
+  --bg: #020617;
+  --surface: rgba(15, 23, 42, 0.6);
+  --border: rgba(255, 255, 255, 0.05);
+  --text: rgba(226, 232, 240, 0.85);
+  --muted: rgba(148, 163, 184, 0.5);
+  --dim: rgba(148, 163, 184, 0.2);
+}
+
+body {
+  background: radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.7;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.scanline {
+  background: linear-gradient(to bottom, transparent 50%, rgba(34, 211, 238, 0.03) 50%);
+  background-size: 100% 4px;
+}
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.core-glow {
+  box-shadow: 0 0 80px -10px rgba(34, 211, 238, 0.4), inset 0 0 40px rgba(34, 211, 238, 0.2);
+}
